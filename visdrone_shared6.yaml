@@ -1,0 +1,11 @@
+path: /content/visdrone_assignment/shared6_8aaedc5d96
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: person
+  1: bicycle
+  2: car
+  3: motorcycle
+  4: bus
+  5: truck
