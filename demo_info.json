@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/intel-iot-devkit/sample-videos/raw/master/person-bicycle-car-detection.mp4",
+  "source_type": "prerecorded video streamed sequentially at source frame rate",
+  "duration_seconds": 18.0,
+  "frames": 216,
+  "source_fps": 12.0,
+  "mean_processing_fps": 51.28701974252752,
+  "mean_detections_per_frame": 0.6851851851851852,
+  "class_detections": {
+    "person": 49,
+    "bicycle": 0,
+    "car": 99,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "license": "Intel IoT DevKit sample-videos, CC BY 4.0"
+}

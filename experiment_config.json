@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "imgsz": 640,
+  "batch": 16,
+  "epochs": 15,
+  "lr0": 0.001,
+  "optimizer": "AdamW",
+  "conf": 0.25,
+  "match_iou": 0.5,
+  "nms_iou": 0.7,
+  "max_det": 1000,
+  "min_conf": 0.001,
+  "limits": {
+    "train": 600,
+    "val": 150,
+    "test": 200
+  },
+  "shared_classes": [
+    "person",
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "visdrone_map": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "10": 3,
+    "9": 4,
+    "6": 5
+  },
+  "coco_map": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "5": 4,
+    "7": 5
+  },
+  "architecture": "YOLOv8n"
+}

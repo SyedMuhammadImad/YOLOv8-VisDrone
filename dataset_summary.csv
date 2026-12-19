@@ -1,0 +1,4 @@
+split,images,objects,ignored,person,bicycle,car,motorcycle,bus,truck
+test,200,8510,1144,3471,182,3481,723,324,329
+train,600,29805,4022,9857,990,14130,3111,472,1245
+val,150,9719,1269,3932,371,3872,1281,77,186
